@@ -81,7 +81,7 @@ markdown: kramdown
 highlighter: rouge
 
 include:
-  - .well_known/
+  - .well-known/
 
 # Exclude from processing.
 # The following items will not be processed, by default.
